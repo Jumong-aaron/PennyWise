@@ -161,16 +161,20 @@ public class ExpenseTrackerGUI extends JFrame {
         return sidebar;
     }
 
-    private BufferedImage loadLogo() {
-        try {
-            File f = new File(Theme.LOGO_FILE);
-            if (f.exists()) {
-                return ImageIO.read(f);
-            }
-        } catch (IOException ex) {
-      
+    try {
+        File f = new File("PennyWise Piggy Bank Logo.png");
+
+        if (f.exists()) {
+            return ImageIO.read(f);
+        } else {
+            System.out.println("Logo file not found!");
         }
-        return null;
+
+    } catch (IOException ex) {
+        ex.printStackTrace();
+    }
+
+    return null;
     }
 
     private BubbleButton navButton(String text, Runnable action) {
