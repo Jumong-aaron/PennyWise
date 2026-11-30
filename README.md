@@ -7,7 +7,7 @@
   <b>OOP 101</b><br>
   <b>CS 2101<b><br>
   <b>Group 11 Three Idiots<b><br>
-  Perez, Jaspher A<br>
+  Perez, Jaspher A.<br>
   Perez, Sean Kelvin A.<br>
   Villaverde, John Aaron C.
 </p>
@@ -43,9 +43,9 @@ The project aims to:
 
 ## Target Users
 
-**Allowance or Salary Recipients ** Track spending from their allowance or salary and calculate their total expenses 
+Allowance or Salary Recipients - Track spending from their allowance or salary and calculate their total expenses 
 
-**Individuals** wRecord their daily expenses, monitor their spending, track their expenses and review their expenses by category
+**Individuals** - Record their daily expenses, monitor their spending, track their expenses and review their expenses by category
 
 ## Main Features
 
@@ -78,9 +78,9 @@ The project aims to:
 
 | Team Member | Role / Responsibilities |
 | --- | --- |
-| **[Perez, Jaspher A]** | Project planningm, Documentation, and Implementation] |
-| **[Perez, Sean Kelvin A.]** | [Develop the Expense and ExpenseManager classes, and File handling] |
-| **[Villaverde, John Aaron C.]** | [Develop the GUI and user interface, testing and debugging] |
+| **Perez, Jaspher A.** | Project planningm, Documentation, and Implementation |
+| **Perez, Sean Kelvin A.** | Develop the Expense and ExpenseManager classes, and File handling |
+| **Villaverde, John Aaron C.** | Develop the GUI and user interface, testing and debugging |
 
 ## OOP Concepts
 
